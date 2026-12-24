@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="PlugSleuth logo">
+<rect width="256" height="256" rx="56" fill="#14213d"/>
+<circle cx="112" cy="112" r="62" fill="none" stroke="#f4f1ea" stroke-width="16"/>
+<path d="M158 158l46 46" stroke="#f4f1ea" stroke-width="24" stroke-linecap="round"/>
+<g fill="#ffb703"><rect x="90" y="72" width="12" height="30" rx="6"/><rect x="122" y="72" width="12" height="30" rx="6"/><path d="M78 98h68v12a34 34 0 0 1-28 33.500V160h-12v-16.500A34 34 0 0 1 78 110z"/></g>
+</svg>

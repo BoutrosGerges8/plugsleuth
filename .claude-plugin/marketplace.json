@@ -1,0 +1,12 @@
+{
+  "name": "plugsleuth",
+  "owner": { "name": "Boutros Gerges" },
+  "description": "PlugSleuth: find and check Claude plugins before you add them.",
+  "plugins": [
+    {
+      "name": "plugsleuth",
+      "source": "./",
+      "description": "Find Claude plugins, check what is inside them, then get the exact steps to add them."
+    }
+  ]
+}

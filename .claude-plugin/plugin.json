@@ -1,0 +1,8 @@
+{
+  "name": "plugsleuth",
+  "version": "1.0.0",
+  "description": "Find Claude plugins, check what is inside them, then get the exact steps to add them.",
+  "author": { "name": "Boutros Gerges" },
+  "license": "MIT",
+  "keywords": ["claude-plugins", "plugin-finder", "marketplace", "search", "discovery", "safety", "agent-skills"]
+}
